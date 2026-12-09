@@ -100,7 +100,13 @@ npm run watch
 
 Publicación
 
-El proyecto está preparado para su publicación mediante GitHub Pages. El enlace se incorporará una vez configurada la publicación de esta entrega.
+El sitio web se encuentra publicado mediante GitHub Pages:
+
+https://santiagocatalanprogramando.github.io/Tienda-de-Sopitax-ENTREGA-7/
+
+Repositorio
+
+https://github.com/SantiagoCatalanPROGRAMANDO/Tienda-de-Sopitax-ENTREGA-7
 
 Autor
 
