@@ -1,0 +1,28 @@
+@use "../utilities/variables" as *;
+
+// =========================
+// TIPOGRAFÍA GENERAL
+// =========================
+
+body {
+    font-family: $fuente-principal;
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: $tamano-h1;
+}
+
+h2 {
+    font-size: $tamano-h2;
+}
+
+h3 {
+    font-size: $tamano-h3;
+}

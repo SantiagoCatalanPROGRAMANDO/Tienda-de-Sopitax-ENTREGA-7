@@ -1,0 +1,52 @@
+@use "../utilities/variables" as *;
+
+// =========================
+// PIE DE PÁGINA
+// =========================
+
+footer {
+    background-color: $color-oscuro;
+    color: $color-fondo;
+    text-align: center;
+    padding: 22px 16px;
+
+    a {
+        color: $color-dorado;
+        transition: color $transicion-normal, background-color $transicion-normal;
+
+        &:hover,
+        &:focus {
+            color: $color-blanco;
+            text-decoration: underline;
+        }
+
+        &:active {
+            color: $color-violeta;
+        }
+    }
+
+    nav {
+        margin-top: 12px;
+
+        ul {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            list-style: none;
+        }
+    }
+}
+
+// =========================
+// AJUSTES PARA CELULARES
+// =========================
+
+@media (max-width: $breakpoint-mobile) {
+    footer {
+        padding: 20px 12px;
+    }
+}
+
+

@@ -1,0 +1,64 @@
+@use "../utilities/variables" as *;
+
+// =========================
+// NAVBAR BOOTSTRAP
+// =========================
+
+header {
+    .navbar {
+        width: 100%;
+        border-radius: $radio-medio;
+    }
+
+    .navbar-brand {
+        color: $color-dorado;
+        font-size: 1.3rem;
+
+        &:hover {
+            color: $color-blanco;
+        }
+    }
+
+    .navbar-nav {
+        gap: 8px;
+
+        .nav-link {
+            color: $color-fondo;
+            padding: 8px 12px;
+            border-radius: $radio-pequeno;
+            transition: background-color $transicion-normal, color $transicion-normal;
+
+            &:hover,
+            &:focus {
+                background-color: $color-violeta;
+                color: $color-blanco;
+            }
+
+            &.active {
+                color: $color-dorado;
+            }
+        }
+    }
+
+    .navbar-toggler {
+        border-color: $color-dorado;
+    }
+}
+
+// =========================
+// RESPONSIVE DESKTOP
+// =========================
+
+@media (min-width: $breakpoint-desktop) {
+    header {
+        .navbar {
+            width: auto;
+            flex-grow: 1;
+            margin-left: 30px;
+        }
+
+        .navbar-nav {
+            gap: 8px;
+        }
+    }
+}

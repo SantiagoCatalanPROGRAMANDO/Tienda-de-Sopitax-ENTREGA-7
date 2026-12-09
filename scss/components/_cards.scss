@@ -1,0 +1,163 @@
+@use "../utilities/variables" as *;
+
+// =========================
+// TARJETAS DE PRODUCTOS
+// =========================
+
+.tarjeta-producto {
+    transition: transform $transicion-normal, box-shadow $transicion-normal;
+
+    &:hover {
+        transform: translateY(-5px);
+        box-shadow: $sombra-tarjeta;
+    }
+}
+
+// =========================
+// GRID DE INICIO
+// =========================
+
+.inicio-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "bienvenida"
+        "imagen";
+    gap: 20px;
+    align-items: center;
+}
+
+.inicio-texto {
+    grid-area: bienvenida;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.inicio-imagen {
+    grid-area: imagen;
+}
+
+// =========================
+// GRID DE PRODUCTOS
+// =========================
+
+.productos-intro {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "presentacion"
+        "foto";
+    gap: 20px;
+    align-items: center;
+}
+
+.productos-texto {
+    grid-area: presentacion;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.productos-imagen {
+    grid-area: foto;
+}
+
+// =========================
+// GRID DE CATEGORÍAS
+// =========================
+
+.categorias {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "cartas"
+        "accesorios"
+        "coleccion";
+    gap: 20px;
+
+    article {
+        margin-bottom: 0;
+        padding: 24px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+}
+
+.categoria-cartas {
+    grid-area: cartas;
+}
+
+.categoria-accesorios {
+    grid-area: accesorios;
+}
+
+.categoria-coleccion {
+    grid-area: coleccion;
+}
+
+// =========================
+// CARRUSEL
+// =========================
+
+.carousel {
+    border-radius: $radio-grande;
+    overflow: hidden;
+
+    .carousel-control-prev,
+    .carousel-control-next {
+        transition: opacity $transicion-normal;
+    }
+
+    .carousel-indicators {
+        button {
+            transition: opacity $transicion-normal, transform $transicion-normal;
+
+            &:focus {
+                outline: 2px solid $color-dorado;
+                outline-offset: 3px;
+            }
+        }
+    }
+}
+
+// =========================
+// RESPONSIVE DESKTOP
+// =========================
+
+@media (min-width: $breakpoint-desktop) {
+    .inicio-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas: "bienvenida imagen";
+        gap: 32px;
+    }
+
+    .productos-intro {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas: "presentacion foto";
+        gap: 32px;
+    }
+
+    .categorias {
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-areas: "cartas accesorios coleccion";
+        gap: 24px;
+    }
+}
+
+// =========================
+// AJUSTES PARA CELULARES
+// =========================
+
+@media (max-width: $breakpoint-mobile) {
+    .inicio-grid,
+    .productos-intro {
+        gap: 16px;
+    }
+
+    .galeria {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+}

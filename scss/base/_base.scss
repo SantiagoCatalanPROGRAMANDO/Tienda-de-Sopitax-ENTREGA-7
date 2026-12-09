@@ -1,0 +1,65 @@
+@use "../utilities/variables" as *;
+
+// RESET GENERAL
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+// ESTILOS GENERALES
+body {
+    background-color: $color-fondo;
+    color: $color-texto;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: $color-violeta;
+}
+
+p {
+    margin-bottom: 0;
+}
+
+// CONTENIDO PRINCIPAL
+main {
+    width: $ancho-contenido;
+    max-width: $ancho-maximo;
+    margin: 0 auto;
+    padding: 24px 0;
+
+    section,
+    article {
+        margin-bottom: 24px;
+        padding: 20px;
+        background-color: $color-blanco;
+        border-radius: $radio-grande;
+
+        h2 {
+            color: $color-oscuro;
+        }
+    }
+}
+
+// IMÁGENES Y FIGURAS
+figure {
+    margin: 16px 0;
+    text-align: center;
+
+    img {
+        display: block;
+        margin: 0 auto;
+        border-radius: $radio-medio;
+        transition: transform $transicion-normal, box-shadow $transicion-normal;
+
+        &:hover {
+            transform: scale(1.02);
+            box-shadow: $sombra-imagen;
+        }
+    }
+}

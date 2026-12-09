@@ -1,0 +1,32 @@
+// PALETA DE COLORES
+$color-fondo: #F4F4F8;
+$color-texto: #22253B;
+$color-oscuro: #171A2E;
+$color-dorado: #E0B44C;
+$color-violeta: #6C63FF;
+$color-blanco: #FFFFFF;
+
+// TIPOGRAFIA
+$fuente-principal: "Abel", Arial, sans-serif;
+$tamano-h1: 2.5rem;
+$tamano-h2: 1.8rem;
+$tamano-h3: 1.3rem;
+
+// ESPACIADOS Y MEDIDAS
+$ancho-contenido: 92%;
+$ancho-maximo: 1100px;
+$radio-pequeno: 5px;
+$radio-medio: 8px;
+$radio-grande: 10px;
+
+// TRANSICIONES
+$transicion-rapida: 0.2s ease;
+$transicion-normal: 0.3s ease;
+
+// SOMBRAS
+$sombra-tarjeta: 0 8px 18px rgba(23, 26, 46, 0.16);
+$sombra-imagen: 0 4px 12px rgba(23, 26, 46, 0.18);
+
+// PUNTOS DE QUIEBRE
+$breakpoint-mobile: 575px;
+$breakpoint-desktop: 1024px;
