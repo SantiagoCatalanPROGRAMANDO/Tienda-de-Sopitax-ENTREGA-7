@@ -1,38 +1,32 @@
-// =========================
-// MIXIN PARA FLEXBOX
-// =========================
+@use "variables" as *;
 
+// MIXIN PARA FLEXBOX
 @mixin flex-center {
     display: flex;
     align-items: center;
     justify-content: center;
 }
 
-// =========================
-// MIXIN PARA SOMBRAS
-// =========================
-
+// MIXIN PARA SOMBRAS Y EFECTOS HOVER
 @mixin sombra-hover {
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transition: transform $transicion-normal, box-shadow $transicion-normal;
 
     &:hover {
         transform: translateY(-5px);
-        box-shadow: 0 8px 18px rgba(23, 26, 46, 0.16);
+        box-shadow: $sombra-tarjeta;
     }
 }
 
-// =========================
-// MIXIN RESPONSIVE
-// =========================
-
+// MIXIN RESPONSIVE DESKTOP
 @mixin desktop {
-    @media (min-width: 1024px) {
+    @media (min-width: $breakpoint-desktop) {
         @content;
     }
 }
 
+// MIXIN RESPONSIVE MOBILE
 @mixin mobile {
-    @media (max-width: 575px) {
+    @media (max-width: $breakpoint-mobile) {
         @content;
     }
 }
